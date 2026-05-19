@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Dr Nesta Collingridge-Padbury</title>
+  <meta name="description" content="For selected speaking, advisory, publication or collaboration enquiries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Nesta Collingridge-Padbury</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="enterprise-risk-intelligence.html">Enterprise Risk</a></li>
+      <li><a href="patient-experience-intelligence.html">Patient Experience</a></li>
+      <li><a href="ai-enabled-governance.html">AI Governance</a></li>
+      <li><a href="book.html">Book</a></li>
+      <li><a href="insights.html">Insights</a></li>
+      <li><a href="tools-frameworks.html">Tools</a></li>
+      <li><a href="speaking-advisory.html">Speaking</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section style="padding-top: 10rem;"></section>
+
+<section class="section-narrow">
+  <h1>Contact</h1>
+
+  <p>For selected speaking, advisory, publication or collaboration enquiries, please use the form below or reach out directly.</p>
+
+  <p>Due to current executive commitments, availability is limited and priority is given to work aligned with healthcare enterprise risk, patient experience intelligence, AI-enabled governance and serious system improvement.</p>
+
+  <form style="margin-top: 3rem;" action="#" method="POST">
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div class="form-group">
+      <label for="organisation">Organisation</label>
+      <input type="text" id="organisation" name="organisation">
+    </div>
+    <div class="form-group">
+      <label for="enquiry">Enquiry</label>
+      <textarea id="enquiry" name="enquiry" rows="6" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Send enquiry</button>
+  </form>
+
+  <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--grey-light);">
+    <p style="font-size: 0.95rem; color: var(--grey);">You can also connect via <a href="https://www.linkedin.com/in/dr-nesta-collingridge-padbury-47690a245/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Dr Nesta Collingridge-Padbury | Healthcare Enterprise Risk Intelligence</p>
+  <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+    <a href="about.html">About</a> ·
+    <a href="enterprise-risk-intelligence.html">Enterprise Risk</a> ·
+    <a href="patient-experience-intelligence.html">Patient Experience</a> ·
+    <a href="ai-enabled-governance.html">AI Governance</a> ·
+    <a href="book.html">Book</a> ·
+    <a href="insights.html">Insights</a> ·
+    <a href="contact.html">Contact</a>
+  </p>
+</footer>
+
+</body>
+</html>
